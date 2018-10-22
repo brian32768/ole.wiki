@@ -1,56 +1,17 @@
 Welcome to the ole wiki!
 
-This is what npm install' looks like right now. (2018-10-21)
-<pre>
-npm install
-npm WARN deprecated babel-preset-es2015@6.24.1: 🙌  Thanks for using Babel: we recommend using babel-preset-env now: please read babeljs.io/env to update!
-npm WARN deprecated openlayers@3.16.0: Please use the ol package instead
-npm WARN deprecated jade@0.26.3: Jade has been renamed to pug, please install the latest version of pug instead of jade
-npm WARN deprecated npmconf@0.0.24: this package has been reintegrated into npm and is now out of date with respect to npm
-npm WARN deprecated nomnom@1.8.1: Package no longer supported. Contact support@npmjs.com for more info.
-npm WARN deprecated vector-tile@1.2.1: This module has moved: please install @mapbox/vector-tile instead
-npm WARN deprecated graceful-fs@2.0.3: please upgrade to graceful-fs 4 for compatibility with current and future versions of Node.js
-npm WARN deprecated minimatch@0.2.14: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
-npm WARN deprecated node-uuid@1.4.8: Use uuid module instead
-npm WARN deprecated wrench@1.5.9: wrench.js is deprecated! You should check out fs-extra (https://github.com/jprichardson/node-fs-extra) for any operations you were using wrench for. Thanks for all the usage over the years.
-npm WARN deprecated minimatch@3.0.0: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
-npm WARN deprecated point-geometry@0.0.0: This module has moved: please install @mapbox/point-geometry instead
-npm WARN deprecated hoek@0.9.1: The major version is no longer supported. Please update to 4.x or newer
-npm WARN deprecated minimatch@0.3.0: Please update to minimatch 3.0.2 or higher to avoid a RegExp DoS issue
-npm WARN deprecated coffee-script@1.12.7: CoffeeScript on NPM has moved to "coffeescript" (no hyphen)
-npm WARN deprecated graceful-fs@3.0.11: please upgrade to graceful-fs 4 for compatibility with current and future versions of Node.js
-npm WARN deprecated hoek@2.16.3: The major version is no longer supported. Please update to 4.x or newer
+ole was built in 2015 and not maintained so it's stuck at OpenLayers 3.
+This fork is an attempt to update it.
 
-> openlayers@3.16.0 install C:\Users\brian\source\repos\ole\node_modules\openlayers
-> node tasks/install.js
+== Status today ==
 
+2018-10-22 -- Trying to do a dumb simple build under parcel. I have no interest in learning any older packagers. I have enough to learn already.
 
-> phantomjs@1.9.7-15 install C:\Users\brian\source\repos\ole\node_modules\phantomjs
-> node install.js
+Node's been trying to import [http://steelydylan.github.io/Atlas.js/ Atlas] for about 15 minutes now. Stuck??
+I guess it thinks Atlas is a dependency for something? What? I guess I should keep a copy of the unsullied code around
+and built.
 
-WARN invalid config loglevel="notice"
-Download already available at C:\Temp\phantomjs\phantomjs-1.9.7-windows.zip
-Extracting zip contents
-Copying extracted folder C:\Temp\phantomjs\phantomjs-1.9.7-windows.zip-extract-1540179419534\phantomjs-1.9.7-windows -> C:\Users\brian\source\repos\ole\node_modules\phantomjs\lib\phantom
-Writing location.js file
-Done. Phantomjs binary available at C:\Users\brian\source\repos\ole\node_modules\phantomjs\lib\phantom\phantomjs.exe
+2018-10-20 -- I found out if I build the original Ole and just run it, it generates about 100 warning messages
+but still seems to work okay.
 
-> closure-util@1.13.1 postinstall C:\Users\brian\source\repos\ole\node_modules\closure-util
-> node ./bin/closure-util.js update
-
-info install Downloading http://dl.google.com/closure-compiler/compiler-20160315.zip
-info install Downloading https://github.com/google/closure-library/archive/v20160315.zip
-info install Download complete: C:\Users\brian\source\repos\ole\node_modules\closure-util\.deps\compiler\2b6f9c7cd3d4fc9dd0bd376d68d3a9bf456630a7
-info install Download complete: C:\Users\brian\source\repos\ole\node_modules\closure-util\.deps\library\b06c979ecae7d78dd1ac4f7b09adec643baac308
-
-> openlayers@3.16.0 postinstall C:\Users\brian\source\repos\ole\node_modules\openlayers
-> closure-util update
-
-npm notice created a lockfile as package-lock.json. You should commit this file.
-npm WARN optional SKIPPING OPTIONAL DEPENDENCY: fsevents@1.2.4 (node_modules\fsevents):
-npm WARN notsup SKIPPING OPTIONAL DEPENDENCY: Unsupported platform for fsevents@1.2.4: wanted {"os":"darwin","arch":"any"} (current: {"os":"win32","arch":"x64"})
-
-added 916 packages in 31.891s
-
-`added 916 packages in 31.891s`
-</pre>
+2018-10-19 -- "npm install" generates 100 warnings, should I fix them? All due to outdated versions of code including things that have changed names for example Jade is now Pug. I cannot find any references to Jade in the code so I think purging it from the package.json might fix that one?
