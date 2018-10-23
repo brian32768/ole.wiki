@@ -5,11 +5,13 @@ This fork is an attempt to update it.
 
 == Status today ==
 
+2018-10-23 -- It's working now. Have to smooth out the hacks I put in to make it work, then check it all in here.
+
 2018-10-22 -- Trying to do a dumb simple build under parcel. I have no interest in learning any older packagers. I have enough to learn already.
 
 Node's been trying to import [http://steelydylan.github.io/Atlas.js/ Atlas] for about 15 minutes now. Stuck??
 I guess it thinks Atlas is a dependency for something? What? I guess I should keep a copy of the unsullied code around
-and built.
+and built. ''Back from lunch, yep, stuck!'' :-)
 
 2018-10-20 -- I found out if I build the original Ole and just run it, it generates about 100 warning messages
 but still seems to work okay.
